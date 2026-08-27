@@ -7,9 +7,11 @@ I help businesses, brands, and creators create professional AI-powered videos an
 What I do
 
 AI Video Production
+
 AI videos • AI avatars • social media videos • cinematic storytelling • marketing videos • video editing
 
 Business Automation
+
 n8n • Make.com • Zapier • APIs • Webhooks • AI workflows • AI agents • Python automation
 
 ---
