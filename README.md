@@ -1,120 +1,41 @@
- Hi, I'm Azeez Anuoluwapo
+Hi, I'm Azeez Anuoluwapo
 
- AI Video Creator & Business Automation Specialist
+ AI Video Creator |  Business Automation Specialist
 
-I help businesses, brands, and creators turn ideas and repetitive processes into professional AI-powered videos and automated workflows.
+I help businesses, brands, and creators create professional AI-powered videos and automate repetitive business processes.
 
-My work combines AI video production, creative post-production, workflow automation, APIs, webhooks, and AI-powered systems to help clients create content and streamline their operations.
+What I do
 
----
+AI Video Production
+AI videos • AI avatars • social media videos • cinematic storytelling • marketing videos • video editing
 
- AI Video Production
-
-I create professional AI-powered videos from concept or client-provided scripts through production and final delivery.
-
-What I create
-
--  AI-Generated Videos
--  AI Avatar & Presenter Videos
--  Instagram & Facebook Reels
--  Cinematic AI Storytelling
--  Marketing & Promotional Videos
--  Business & Brand Videos
--  AI Voiceover & Narration
--  Professional Video Editing
--  AI Visual Generation
-
- Explore my AI Video Portfolio
-
-[AI Video Production Repository](https://github.com/auoluwapoautomat/ai-video-production)
+Business Automation
+n8n • Make.com • Zapier • APIs • Webhooks • AI workflows • AI agents • Python automation
 
 ---
 
- AI Business Automation
+ Featured Work
 
-I design automation systems that connect applications, APIs, webhooks, AI services, and backend processes to reduce repetitive manual work.
+[AI Video Production Portfolio](https://github.com/auoluwapoautomat/ai-video-production)
 
- What I build
+Explore examples of my AI video production, creative workflows, editing, AI avatars, and social media content.
 
--  n8n Workflows
--  Make.com Automations
--  Zapier Integrations
--  API Integrations
--  Webhook Automation
--  AI-Powered Workflows
--  AI Agents
--  Email Automation
--  E-commerce Automation
--  Python Automation
+[AI Business Automation Portfolio](https://github.com/auoluwapoautomat/ai-business-automation)
 
- Explore my Automation Portfolio
-
-[AI Business Automation Repository](https://github.com/auoluwapoautomat/ai-business-automation)
+Explore my automation experience with n8n, Make.com, Zapier, APIs, webhooks, and AI-powered workflows.
 
 ---
 
- Tools & Technologies
-
-AI Video
-
-HeyGen • Runway • Sora • Kling AI • Veo 3 • Luma Dream Machine • Synthesia • Pika Labs • Google Flow • Higgsfield
-
-Automation
-
-n8n • Make.com • Zapier • Webhooks • REST APIs • Python • JSON
-
-AI & Creative
-
-OpenAI • Groq • Midjourney • FLUX • Adobe Firefly • ElevenLabs
-
-Video Editing
-
-Premiere Pro • DaVinci Resolve • CapCut Pro • Topaz AI
-
----
-
- Work With Me
+ Hire Me
 
 I'm available for freelance projects involving:
 
-AI Video Production • AI Avatars • Social Media Content • AI Storytelling • Business Automation • n8n • Make.com • Zapier • API Integrations • AI Workflows
-
----
-
- Find Me Online
-
- Upwork
+AI Video Production • AI Avatars • AI Storytelling • Social Media Content • n8n • Make.com • Zapier • API Integrations • AI Automation
 
 [View My Upwork Profile](https://www.upwork.com/freelancers/~01c25f2eeee8888c8b)
 
-My Upwork profile contains my detailed freelance portfolio and client work.
+ [Visit My Website](https://jigglebox-ai-growth.lovable.app/)
 
- Website
+ [Connect on LinkedIn](https://www.linkedin.com/in/anuoluwapo-aminat-azeez-4b05313b0/)
 
-[Visit My Website](https://jigglebox-ai-growth.lovable.app/)
-
- LinkedIn
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/anuoluwapo-aminat-azeez-4b05313b0/)
-
- 𝕏 X / Twitter
-
-[Follow me on X](https://x.com/JiggleBoxStudio)
-
----
-
- About Me
-
-I work at the intersection of AI, video production, creative technology, and business automation.
-
-For video projects, clients may provide a script or concept while I handle the AI generation, visual development, voice, editing, post-production, and final delivery.
-
-For automation projects, I build workflows that connect business applications and services using automation platforms, APIs, webhooks, AI, and custom logic.
-
----
-
-Let's Build Something
-
-Have a video idea that needs production or a repetitive business process that needs automation?
-
-Let's turn it into a working solution.
+ [Follow me on X](https://x.com/JiggleBoxStudio)
